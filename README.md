@@ -1,35 +1,55 @@
-![Murad Muqbel — Independent practice in Berlin. Design instinct. Engineering discipline. Creative development and AI systems.](./assets/profile-masthead.svg)
+![Murad Muqbel — Independent practice in Berlin. Design instinct. Engineering discipline.](./assets/profile-masthead.svg)
 
 ## Between expression and engineering.
 
-I'm a developer and independent creative technologist based in Berlin. I work across interfaces, visual design and AI systems, exploring how software can be both useful and expressive.
+I'm a developer and independent creative technologist based in Berlin, working across interactive experiences, visual design and applied AI.
 
-My interests span the experience people see and the architecture that makes it possible.
+## 01 / Selected practice
 
-### 01 / Practice
+![AI Studio OS — illustrative editorial artwork](./assets/featured-studio.svg)
+
+**AI Studio OS** · Independent research and development
+
+Exploring AI-assisted workflows for complex production tasks. An ongoing systems-engineering project, not a released commercial product.
+
+![Made Otherwise — illustrative editorial artwork](./assets/featured-creative.svg)
+
+**Made Otherwise** · Creative technology research
+
+Exploring the intersection of visual expression, interactive experiences and creative production. Independent experimental work.
+
+![Taste Intelligence — illustrative editorial artwork](./assets/featured-taste.svg)
+
+**Taste Intelligence** · Experimental research
+
+Investigating visual quality and evaluation in creative work. Research remains experimental.
+
+![Creative Web Lab — illustrative editorial artwork](./assets/featured-lab.svg)
+
+**Creative Web Lab** · Independent experiments
+
+Exploring immersive web experiences, cinematic transitions and visual storytelling.
+
+*The graphics above are editorial illustrations, not product screenshots. Proprietary implementations remain private. Selected demonstrations will be added after review.*
+
+## 02 / Public engineering archive
+
+Earlier application projects and development work:
+
+- [**ReelRave**](https://github.com/muradgm/ReelRave) — movie review application.
+- [**Lango**](https://github.com/muradgm/Lango)
+- [**Navo**](https://github.com/muradgm/Navo)
+- [**LOKA**](https://github.com/muradgm/LOKA)
+
+## 03 / Practice
 
 | Creative development | Applied intelligence |
 | :--- | :--- |
-| Responsive interfaces and interactive web experiences | AI-assisted workflows and agent orchestration |
-| Visual direction, typography and interaction | Structured research and evaluation |
-| Frontend and full-stack application development | Prototyping and automation |
-
-### 02 / Public work
-
-A selection of application projects from my public GitHub archive. These represent earlier development work, not a claim that every project is production-ready.
-
-- [**Lango**](https://github.com/muradgm/Lango) — language-learning application.
-- [**ReelRave**](https://github.com/muradgm/ReelRave) — movie review application.
-- [**Navo**](https://github.com/muradgm/Navo) — application project.
-- [**LOKA**](https://github.com/muradgm/LOKA) — web development project.
-
-Current independent research and proprietary systems remain private.
-
-### 03 / Tools & approach
+| Responsive interfaces and interactive web experiences | AI-assisted workflows and automation |
+| Visual direction, typography and interaction | Research and evaluation |
+| Frontend and full-stack development | Prototyping |
 
 JavaScript · TypeScript · React · Node.js · Git · Figma
-
-I value deliberate visual choices, readable implementation, evidence-led iteration and the distinction between an interesting prototype and a finished product.
 
 ---
 
