@@ -38,12 +38,11 @@ Exploring immersive websites, cinematic transitions and interactive visual story
 
 ## 02 / Public engineering archive
 
-Earlier application projects and development work:
+Selected public development work, from recent prototypes to earlier collaborative projects:
 
-- [**ReelRave**](https://github.com/muradgm/ReelRave) — movie review application.
-- [**Lango**](https://github.com/muradgm/Lango)
-- [**Navo**](https://github.com/muradgm/Navo)
-- [**LOKA**](https://github.com/muradgm/LOKA)
+- [**Lango**](https://github.com/muradgm/Lango) — early native Android prototype for adaptive language learning (2026).
+- [**ReelRave**](https://github.com/muradgm/ReelRave) — earlier full-stack movie application (2023).
+- [**LOKA**](https://github.com/muradgm/LOKA) — collaborative full-stack course project exploring sustainable local communities (2022).
 
 ## 03 / Practice
 
