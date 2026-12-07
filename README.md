@@ -12,7 +12,7 @@ I'm a developer and independent creative technologist based in Berlin, working a
 
 Exploring AI-assisted workflows for complex production tasks. An ongoing systems-engineering project, not a released commercial product.
 
-![Made Otherwise — illustrative editorial artwork](./assets/featured-creative.svg)
+![Made Otherwise — illustrative editorial artwork](./assets/featured-made-otherwise-v2.svg)
 
 **Made Otherwise** · Creative technology research
 
