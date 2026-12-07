@@ -6,31 +6,35 @@ I'm a developer and independent creative technologist based in Berlin, working a
 
 ## 01 / Selected practice
 
-![AI Studio OS — illustrative editorial artwork](./assets/featured-studio.svg)
+![Made Otherwise — editorial illustration](./assets/featured-made-otherwise-v2.svg)
 
-**AI Studio OS** · Independent research and development
+**Made Otherwise** · Independent creative technology research
 
-Exploring AI-assisted workflows for complex production tasks. An ongoing systems-engineering project, not a released commercial product.
+Exploring visual identities, art direction and interactive digital experiences through independent creative experiments.
 
-![Made Otherwise — illustrative editorial artwork](./assets/featured-made-otherwise-v2.svg)
+![GlyphForge — editorial illustration, not generated icon output](./assets/featured-glyphforge.svg)
 
-**Made Otherwise** · Creative technology research
+**GlyphForge** · Creative software prototype
 
-Exploring the intersection of visual expression, interactive experiences and creative production. Independent experimental work.
+An icon-system generator designed around coherent families of SVG icons rather than individual assets. Built with Next.js, React and TypeScript. Generation and export workflows remain under verification.
 
-![Taste Intelligence — illustrative editorial artwork](./assets/featured-taste.svg)
+![AI Studio OS — editorial illustration](./assets/featured-studio.svg)
 
-**Taste Intelligence** · Experimental research
+**AI Studio OS** · Applied AI systems research
 
-Investigating visual quality and evaluation in creative work. Research remains experimental.
+Exploring coordinated AI-assisted workflows for complex production tasks. Research and development, not a released commercial product.
 
-![Creative Web Lab — illustrative editorial artwork](./assets/featured-lab.svg)
+![Creative Web Lab — editorial illustration](./assets/featured-lab.svg)
 
 **Creative Web Lab** · Independent experiments
 
-Exploring immersive web experiences, cinematic transitions and visual storytelling.
+Exploring immersive websites, cinematic transitions and interactive visual storytelling.
 
-*The graphics above are editorial illustrations, not product screenshots. Proprietary implementations remain private. Selected demonstrations will be added after review.*
+### Further research
+
+**Taste Intelligence** — experimental investigation of visual quality in creative work.
+
+*Project illustrations are editorial artwork, not screenshots or evidence of product functionality. Proprietary implementations remain private.*
 
 ## 02 / Public engineering archive
 
