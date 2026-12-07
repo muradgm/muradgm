@@ -30,13 +30,21 @@ Exploring coordinated AI-assisted workflows for complex production tasks. Resear
 
 Exploring immersive websites, cinematic transitions and interactive visual storytelling.
 
-### Further research
-
-**Taste Intelligence** — experimental investigation of visual quality in creative work.
-
 *Project illustrations are editorial artwork, not screenshots or evidence of product functionality. Proprietary implementations remain private.*
 
-## 02 / Public engineering archive
+## 02 / Additional selected work
+
+| Project | Focus | Status |
+| :--- | :--- | :--- |
+| TraderFrame | Trading research and paper-simulation software | Research prototype |
+| SignalScout | Website auditing and business lead-review workflows | Prototype; AI features under development |
+| AI Council | AI-assisted technical project workflows | Independent systems development |
+| Visual Memory | Local-first photograph indexing and exploration | Early executable prototype |
+| Taste Intelligence | Experimental visual quality research | Research |
+
+These independent projects are presented at a high level. Source implementations and unapproved project materials remain private.
+
+## 03 / Public engineering archive
 
 Selected public development work, from recent prototypes to earlier collaborative projects:
 
@@ -44,7 +52,7 @@ Selected public development work, from recent prototypes to earlier collaborativ
 - [**ReelRave**](https://github.com/muradgm/ReelRave) — earlier full-stack movie application (2023).
 - [**LOKA**](https://github.com/muradgm/LOKA) — collaborative full-stack course project exploring sustainable local communities (2022).
 
-## 03 / Practice
+## 04 / Practice
 
 | Creative development | Applied intelligence |
 | :--- | :--- |
@@ -52,7 +60,7 @@ Selected public development work, from recent prototypes to earlier collaborativ
 | Visual direction, typography and interaction | Research and evaluation |
 | Frontend and full-stack development | Prototyping |
 
-JavaScript · TypeScript · React · Node.js · Git · Figma
+JavaScript · TypeScript · React · Next.js · Node.js · Git · Figma
 
 ---
 
