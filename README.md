@@ -1,53 +1,67 @@
+![Murad Muqbel — Independent practice in Berlin. Design instinct. Engineering discipline.](./assets/profile-masthead.svg)
 
-<h1>Hey there <img
-src="https://github.com/blackcater/blackcater/raw/main/images/Hi.gif" height="32" /></h1>
+## Between expression and engineering.
 
-<!-- -<br /> -->
+I'm a developer and independent creative technologist based in Berlin, working across interactive experiences, visual design and applied AI.
 
-<p>Welcome to my page!</p>
-<p>I'm <a href="https://muradmuqbel.netlify.com/" target="_blank"><b>Murad Muqbel</b></a>, a passionate Fullstack web developer from <b>Jordan</b>, currently based in  <b>Berlin, Germany</b>.</p>
+## 01 / Selected practice
 
-<br/>
-<h3><img src="/programming.png" width="18"/> I'm currently working on: <b><a href="https://github.com/muradgm/ReelRave" target="_blank"> ReelRave | Movie Review App</a></b></h3>
-<h3><img src="/images/open-book.png" width="18"/> I'm currently learning: <b><a href="https://www.youtube.com/playlist?list=PLC3y8-rFHvwiRYB4-HHKHblh3_bQNJTMa" target="_blank"> Data Structure and Algorithms</a></b></h3>
-<h3><img src="/images/tool-box.png" width="20"/> Tools i use:</h3>
-<p>
-<a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" width="40" height="40" alt="CSS3" /></a>
-<a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="40" height="40" alt="HTML5" /></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
-   <a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" width="40" height="40" alt="React" /></a>
-  <a href="https://nodejs.org/en/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" width="40" height="40" alt="NodeJS" /></a>
-   <a href="https://expressjs.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/express-colored.svg" mix-blend-mode="difference" "width="40" height="40" alt="Express" /></a>
-  <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mongodb-colored.svg" width="40" height="40" alt="MongoDB" /></a>
-  <a href="https://postman.com" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/>
-  <a href="https://git-scm.com/" target="_blank" 
-  rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/>
-<a href="https://sass-lang.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/>
-  <a href="https://getbootstrap.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/>
-  <a href="https://www.figma.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/>
-  <a href="https://www.framer.com/" target="_blank" 
-  rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/framer/framer-icon.svg" alt="framer" width="40" height="40"/>
-     </a>
-</p>
-<br  />
+![Made Otherwise — editorial illustration](./assets/featured-made-otherwise-v2.svg)
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs?username=muradgm&show_icons=true&locale=en&layout=compact" alt="muradgm" />
-<img  src="https://github-readme-stats.vercel.app/api?username=muradgm&show_icons=true&layout=compact" alt="muradgm" />
-<br  />
+**Made Otherwise** · Independent creative technology research
 
-    
-    
-<h3><img src="/images/search.png" width="18"/> Where to find me:</h3>
-<p><a href="mailto:muradgm@gmail.com" target="_blank"><img alt="Gmail" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a> <a href="https://twitter.com/Muradmuqbel" target="_blank"><img alt="Twitter" src="https://img.shields.io/badge/twitter-%231DA1F2.svg?&style=for-the-badge&logo=twitter&logoColor=white" /></a> <a href="https://www.linkedin.com/in/murad-muqbel-b88b38232/" target="_blank"><img alt="LinkedIn" src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-</p>
+Exploring visual identities, art direction and interactive digital experiences through independent creative experiments.
 
-<!---
-     <br/>Currently, the weather in <b>Berlin</b> is: <b> 18°C, <i>clear sky</i></b> Today, the sun rises at <b>05:13</b> and sets at <b>20:51</b>.</p>
-     -->
+![GlyphForge — editorial illustration, not generated icon output](./assets/featured-glyphforge.svg)
+
+**GlyphForge** · Creative software prototype
+
+An icon-system generator designed around coherent families of SVG icons rather than individual assets. Built with Next.js, React and TypeScript. Generation and export workflows remain under verification.
+
+![AI Studio OS — editorial illustration](./assets/featured-studio.svg)
+
+**AI Studio OS** · Applied AI systems research
+
+Exploring coordinated AI-assisted workflows for complex production tasks. Research and development, not a released commercial product.
+
+![Creative Web Lab — editorial illustration](./assets/featured-lab.svg)
+
+**Creative Web Lab** · Independent experiments
+
+Exploring immersive websites, cinematic transitions and interactive visual storytelling.
+
+*Project illustrations are editorial artwork, not screenshots or evidence of product functionality. Proprietary implementations remain private.*
+
+## 02 / Additional selected work
+
+| Project | Focus | Status |
+| :--- | :--- | :--- |
+| TraderFrame | Trading research and paper-simulation software | Research prototype |
+| SignalScout | Website auditing and business lead-review workflows | Prototype; AI features under development |
+| AI Council | AI-assisted technical project workflows | Independent systems development |
+| Visual Memory | Local-first photograph indexing and exploration | Early executable prototype |
+| Taste Intelligence | Experimental visual quality research | Research |
+
+These independent projects are presented at a high level. Source implementations and unapproved project materials remain private.
+
+## 03 / Public engineering archive
+
+Selected public development work, from recent prototypes to earlier collaborative projects:
+
+- [**Lango**](https://github.com/muradgm/Lango) — early native Android prototype for adaptive language learning (2026).
+- [**ReelRave**](https://github.com/muradgm/ReelRave) — earlier full-stack movie application (2023).
+- [**LOKA**](https://github.com/muradgm/LOKA) — collaborative full-stack course project exploring sustainable local communities (2022).
+
+## 04 / Practice
+
+| Creative development | Applied intelligence |
+| :--- | :--- |
+| Responsive interfaces and interactive web experiences | AI-assisted workflows and automation |
+| Visual direction, typography and interaction | Research and evaluation |
+| Frontend and full-stack development | Prototyping |
+
+JavaScript · TypeScript · React · Next.js · Node.js · Git · Figma
+
+---
+
+**Berlin, Germany** · [Email](mailto:muradgm@gmail.com) · [LinkedIn](https://www.linkedin.com/in/murad-muqbel-b88b38232/)
